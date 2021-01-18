@@ -1,5 +1,7 @@
 This page describes all the engine features that are either new and introduced by Phobos or significantly extended or expanded.
 
+## TechnoTypes
+
 ## Buildings
 ### Extended building upgrades logic
 
@@ -9,7 +11,11 @@ This page describes all the engine features that are either new and introduced b
 - One upgrade can now be applied to multiple buildings via the respective tag, comma-separated.
 
 ```ini
-[BuildingType]
+; default values are specified to the right of equals sign
+; value type is described in comment 
+[BUILDINGTYPE]
 PowersUp.Owner=Self ; list of owners (Self, Ally and/or Enemy)
 PowersUp.Buildings= ; list of BuildingTypes
 ```
+
+to be continued
