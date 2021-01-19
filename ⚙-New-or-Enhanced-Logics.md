@@ -17,4 +17,13 @@ PowersUp.Owner=Self ; list of owners (Self, Ally and/or Enemy)
 PowersUp.Buildings= ; list of BuildingTypes
 ```
 
-to be continued
+## Vehicles
+### Remember target when deployed
+
+- Vehicle to building deployers will keep their target when deploying into a building.
+
+In `rulesmd.ini`:
+```ini
+[TECHNOTYPE]                 ; VehicleType
+Deployed.RememberTarget=yes  ; boolean
+```
