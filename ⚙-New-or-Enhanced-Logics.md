@@ -20,7 +20,7 @@ PowersUp.Buildings= ; list of BuildingTypes
 ## Vehicles
 ### Remember target when deployed
 
-- Vehicle to building deployers will keep their target when deploying into a building.
+- Vehicle to building deployers will keep their target when deploying.
 
 In `rulesmd.ini`:
 ```ini
