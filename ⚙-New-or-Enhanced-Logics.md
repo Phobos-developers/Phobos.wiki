@@ -18,7 +18,7 @@ PowersUp.Buildings= ; list of BuildingTypes
 ```
 
 ## Vehicles
-### Remember target when deployed
+### Deployed.RememberTarget= - Remember target when deployed
 
 - Vehicle to building deployers will keep their target when deploying.
 
@@ -29,9 +29,12 @@ Deployed.RememberTarget=yes  ; boolean
 ```
 
 ## Warheads
-### Generate credits on impact
+### TransactMoney= - Generate credits on impact
 
-- Give x credits to the owner of the unit firing this warhead.
+![image](https://media.moddb.com/cache/images/mods/1/30/29781/thumb_620x2000/hackerfinallyworks.gif)  
+*TransactMoney [CnC: Rise of the East](https://www.moddb.com/mods/riseoftheeast)*
+
+- Warheads can now give credits to the owner of the TechnoType firing it.
 
 In `rulesmd.ini`:
 ```ini
