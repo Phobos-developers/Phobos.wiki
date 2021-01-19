@@ -7,12 +7,13 @@ This page lists all user interface additions, changes, fixes that are implemente
 ## Hide unit health bars
 
 ![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)
+*Health bars hidden in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
 
-- Health bar display can now be turned off as needed, hiding both the health bar pips and the selection box.
+- Health bar display can now be turned off as needed, hiding both the health bar box and health pips.
 In 'rulesmd.ini':
 ```ini
-[SOMENAME]        ;TechnoType
-HealthBar.Hide=no ;boolean
+[SOMENAME]         ;TechnoType
+HealthBar.Hide=no  ;boolean
 ```
 
 ## Tooltips
