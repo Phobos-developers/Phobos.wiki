@@ -20,8 +20,6 @@ This page lists all user interface additions, changes, fixes that are implemente
 
 In `uimd.ini`:
 ```ini
-; default values are specified to the right of equals sign; empty means no value
-; accepted value types are described in comments
 [ToolTips]
 ExtendedToolTips=no ; boolean
 CostLabel=          ; CSF entry key
@@ -30,6 +28,6 @@ TimeLabel=          ; CSF entry key
 ```
 In `rulesmd.ini`:
 ```ini
-[TECHNOORSWTYPE]
+[SOMENAME]     ; TechnoType or SWType
 UIDescription= ; CSF entry key
 ```
