@@ -4,6 +4,17 @@ This page lists all user interface additions, changes, fixes that are implemente
 
 - Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
 
+## Hide unit health bars
+
+![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)
+
+- Health bar display can now be turned off as needed, hiding both the health bar pips and the selection box.
+In 'rulesmd.ini':
+```ini
+[SOMENAME]        ;TechnoType
+HealthBar.Hide=no ;boolean
+```
+
 ## Tooltips
 
 ### Extended sidebar tooltips
