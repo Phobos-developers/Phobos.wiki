@@ -38,7 +38,7 @@ Deployed.RememberTarget=yes  ; boolean
 
 In `rulesmd.ini`:
 ```ini
-[WARHEAD]                ; Warhead
+[WARHEAD]                ;Warhead
 TransactMoney=0          ;integer - credits
                          ;This many credits are added to warhead owner's credits when the warhead detonates.
                          ;Use a negative number to subtract credits.
@@ -51,7 +51,7 @@ TransactMoney=0          ;integer - credits
 
 In `rulesmd.ini`:
 ```ini
-[WARHEAD]                 ; Warhead
+[WARHEAD]                 ;Warhead
 SpySat=yes                ;boolean
                           ;Reveals the map to the warhead owner when the warhead detonates.
                           ;Defaults to no
@@ -63,7 +63,7 @@ SpySat=yes                ;boolean
 
 In `rulesmd.ini`:
 ```ini
-[WARHEAD]                 ; Warhead
+[WARHEAD]                 ;Warhead
 BigGap=yes                ;boolean
                           ;Shrouds the map for all opponents when the warhead detonates.
                           ;Defaults to no
