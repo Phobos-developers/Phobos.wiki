@@ -27,3 +27,14 @@ In `rulesmd.ini`:
 [TECHNOTYPE]                 ; VehicleType
 Deployed.RememberTarget=yes  ; boolean
 ```
+
+## Warheads
+### Generate credits on impact
+
+- Give x credits to the owner of the unit firing this warhead.
+
+In `rulesmd.ini`:
+```ini
+[WARHEAD]                 ; Warheads
+TransactMoney=yes         ;(integer - credits)
+```
