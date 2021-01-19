@@ -1,1 +1,34 @@
-stub
+This page lists all user interface additions, changes, fixes that are implemented in Phobos.
+
+## Bugfixes and misc.
+
+- Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
+
+## Tooltips
+
+### Extended sidebar tooltips
+
+`image stub`
+
+- Sidebar tooltips can now display extended information about the TechnoType/SWType when hovered over it's cameo. In addition the low character limit is lifted when the feature is enabled via the corresponding tag, allowing for 1024 character long tooltips.
+- TechnoType's tooltip would display it's name, cost, power and description (when applicable).
+- SWType's tooltip would display it's name, cost,  and recharge time (when applicable).
+- Extended tooltips don't use `TXT_MONEY_FORMAT_1` and `TXT_MONEY_FORMAT_2`. Instead you can specify cost, power and time labels (displayed before correspoding values) with the corresponding tags. By default characters `$ U+0024`, `⚡ U+26A1` and `⌚ U+231A` are used.
+
+> If you use the vanilla font in your mod, you can use the improved font v3 and higher which among everything already includes the mentioned icons.
+
+In `uimd.ini`:
+```ini
+; default values are specified to the right of equals sign; empty means no value
+; accepted value types are described in comments
+[ToolTips]
+ExtendedToolTips=no     ; boolean
+[ToolTips]->CostLabel=  ; CSF entry key
+[ToolTips]->PowerLabel= ; CSF entry key
+[ToolTips]->TimeLabel=  ; CSF entry key
+```
+In `rulesmd.ini`:
+```ini
+[TECHNOORSWTYPE]
+UIDescription= ; CSF entry key
+```
