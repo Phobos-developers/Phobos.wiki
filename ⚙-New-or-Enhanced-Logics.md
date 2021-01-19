@@ -34,10 +34,37 @@ Deployed.RememberTarget=yes  ; boolean
 ![image](https://media.moddb.com/cache/images/mods/1/30/29781/thumb_620x2000/hackerfinallyworks.gif)  
 *TransactMoney [CnC: Rise of the East](https://www.moddb.com/mods/riseoftheeast)*
 
-- Warheads can now give credits to the owner of the TechnoType firing it.
+- Warheads can now give credits to its owner at impact.
 
 In `rulesmd.ini`:
 ```ini
-[WARHEAD]                 ; Warheads
-TransactMoney=yes         ;(integer - credits)
+[WARHEAD]                ; Warhead
+TransactMoney=0          ;integer - credits
+                         ;This many credits are added to warhead owner's credits when the warhead detonates.
+                         ;Use a negative number to subtract credits.
+                         ;Defaults to 0
+```
+### SpySat= - Reveal map for owner on impact
+
+- Warheads can now reveal the entire map on impact.
+- Reveal only applies to the owner of the warhead.
+
+In `rulesmd.ini`:
+```ini
+[WARHEAD]                 ; Warhead
+SpySat=yes                ;boolean
+                          ;Reveals the map to the warhead owner when the warhead detonates.
+                          ;Defaults to no
+```
+### SpySat= - Shroud map for enemies on impact
+
+- Warheads can now shroud the entire map on impact.
+- Shroud only applies to enemies of the warhead owner.
+
+In `rulesmd.ini`:
+```ini
+[WARHEAD]                 ; Warhead
+BigGap=yes                ;boolean
+                          ;Shrouds the map for all opponents when the warhead detonates.
+                          ;Defaults to no
 ```
