@@ -8,7 +8,8 @@ This page lists all user interface additions, changes, fixes that are implemente
 
 ### Extended sidebar tooltips
 
-`image stub`
+![image](https://user-images.githubusercontent.com/17500545/104979024-ff578d00-5a0b-11eb-82ba-883aac57a5e0.png)
+*Extended tooltips used in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
 
 - Sidebar tooltips can now display extended information about the TechnoType/SWType when hovered over it's cameo. In addition the low character limit is lifted when the feature is enabled via the corresponding tag, allowing for 1024 character long tooltips.
 - TechnoType's tooltip would display it's name, cost, power and description (when applicable).
