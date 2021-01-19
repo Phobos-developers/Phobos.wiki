@@ -22,10 +22,10 @@ In `uimd.ini`:
 ; default values are specified to the right of equals sign; empty means no value
 ; accepted value types are described in comments
 [ToolTips]
-ExtendedToolTips=no     ; boolean
-[ToolTips]->CostLabel=  ; CSF entry key
-[ToolTips]->PowerLabel= ; CSF entry key
-[ToolTips]->TimeLabel=  ; CSF entry key
+ExtendedToolTips=no ; boolean
+CostLabel=          ; CSF entry key
+PowerLabel=         ; CSF entry key
+TimeLabel=          ; CSF entry key
 ```
 In `rulesmd.ini`:
 ```ini
