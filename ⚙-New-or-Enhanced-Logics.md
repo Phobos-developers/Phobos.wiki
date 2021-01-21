@@ -5,7 +5,9 @@ This page describes all the engine features that are either new and introduced b
 ## Buildings
 ### Extended building upgrades logic
 
-`image stub`
+![](https://media.moddb.com/cache/images/mods/1/35/34805/thumb_620x2000/powersup.owner.png)
+
+*Upgrading self and ally Power Plants in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
 
 - Building upgrades now can be placed on own buildings, on allied buildings and/or on enemy buildings. These three owners can be specified via the respective tag, comma-separated. When upgrade is placed on building, it automatically changes it's owner to match the building's owner.
 - One upgrade can now be applied to multiple buildings via the respective tag, comma-separated.
