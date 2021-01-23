@@ -33,10 +33,10 @@ HealthBar.Hide=no  ; boolean
 
 ## Loading screen improvements
 
-`image stub`
+`image stub`  
 *Improved loading screens used in [insert your mod name here]*
 
-- PCX files can now be used as loadscreens (*Note: you can specify custom loadscreen with (https://github.com/Ares-Developers/Ares)[Ares] tag* `File.LoadScreen`).
+- PCX files can now be used as loadscreens (*Note: you can specify custom loadscreen with Ares tag* `File.LoadScreen`).
 - The loadscreen size can now be different from the default `800x600` one; if the image is bigger than the screen it's centered and cropped.
 - You can now disable hardcoded black dots that YR engine shows over empty spawn locations, which allows to use prettier and more correctly placed markers that are produced by Map Renderer instead.
 
