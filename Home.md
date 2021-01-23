@@ -14,6 +14,6 @@ The documentation content is split by a few major categories (similiar to Ares d
 ; if no comment to be found - then it's a precise name
 [SOMENAME] ; BuildingType
 ; KeyName=DefaultValue ; accepted type with optional explanation
-; if there's nothing to the right of equals sign - there's either no default value or it's empty
+; if there's nothing to the right of equals sign - the default value is empty/absent
 UIDescription= ; CSF entry key
 ```
