@@ -18,6 +18,19 @@ IngameScore.LoseTheme= ; soundtrack theme ID
 - You can specify custom `gamemd.exe` icon via `-icon` command line argument followed by absolute or relative path to an *.ico file (f. ex. `gamemd.exe -icon Resources/clienticon.ico`).
   - Currently doesn't work with CnC-DDraw as it overrides the icon too.
 
+## Hide health bars
+
+![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)  
+*Health bars hidden in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
+
+- Health bar display can now be turned off as needed, hiding both the health bar box and health pips.
+
+In `rulesmd.ini`:
+```ini
+[SOMENAME]         ; TechnoType
+HealthBar.Hide=no  ; boolean
+```
+
 ## Loading screen improvements
 
 `image stub`
@@ -31,19 +44,6 @@ In `uimd.ini`:
 ```ini
 [LoadingScreen]
 DisableEmptySpawnPositions=no ; boolean
-```
-
-## Hide health bars
-
-![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)  
-*Health bars hidden in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
-
-- Health bar display can now be turned off as needed, hiding both the health bar box and health pips.
-
-In `rulesmd.ini`:
-```ini
-[SOMENAME]         ; TechnoType
-HealthBar.Hide=no  ; boolean
 ```
 
 ## Sidebar / Battle UI
