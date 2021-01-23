@@ -1,8 +1,37 @@
 This page lists all user interface additions, changes, fixes that are implemented in Phobos.
 
-## Bugfixes and misc.
+## Audio
+
+- You can now specify which soundtrack themes would play on win or lose.
+
+In `rulesmd.ini`:
+```ini
+[SOMESIDE]             ; Side
+IngameScore.WinTheme=  ; soundtrack theme ID
+IngameScore.LoseTheme= ; soundtrack theme ID
+```
+
+## Bugfixes and miscellanous
 
 - Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
+- Enabled ability to load full-color non-paletted PCX graphics of any bitness. This applies to every single PCX file that is loaded, including the Ares-supported PCX files.
+- You can specify custom `gamemd.exe` icon via `-icon` command line argument followed by absolute or relative path to an *.ico file (f. ex. `gamemd.exe -icon Resources/clienticon.ico`).
+  - Currently doesn't work with CnC-DDraw as it overrides the icon too.
+
+## Loading screen improvements
+
+`image stub`
+*Improved loading screens used in [insert your mod name here]*
+
+- PCX files can now be used as loadscreens (*Note: you can specify custom loadscreen with (https://github.com/Ares-Developers/Ares)[Ares] tag* `File.LoadScreen`).
+- The loadscreen size can now be different from the default `800x600` one; if the image is bigger than the screen it's centered and cropped.
+- You can now disable hardcoded black dots that YR engine shows over empty spawn locations, which allows to use prettier and more correctly placed markers that are produced by Map Renderer instead.
+
+In `uimd.ini`:
+```ini
+[LoadingScreen]
+DisableEmptySpawnPositions=no ; boolean
+```
 
 ## Hide health bars
 
@@ -15,6 +44,19 @@ In `rulesmd.ini`:
 ```ini
 [SOMENAME]         ; TechnoType
 HealthBar.Hide=no  ; boolean
+```
+
+## Sidebar / Battle UI
+
+- It's now possible to switch hardcoded sidebar button coords to use GDI sidebar coords.
+
+In `rulesmd.ini`:
+```ini
+[SOMESIDE]            ; Side
+Sidebar.GDIPositions= ; boolean
+                      ; default values are:
+                      ; yes for the first side
+                      ; no for others
 ```
 
 ## Tooltips
@@ -44,3 +86,4 @@ In `rulesmd.ini`:
 [SOMENAME]     ; TechnoType or SWType
 UIDescription= ; CSF entry key
 ```
+
