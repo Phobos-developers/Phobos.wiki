@@ -1,6 +1,7 @@
 - Project info
   - [[Home]]
   - [[Contributing]]
+  - [[Credits]]
 - Documentation
   - [[New and Enhanced Logics]]
   - [[Fixed and Improved Logics]]
