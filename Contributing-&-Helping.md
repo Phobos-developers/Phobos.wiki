@@ -30,7 +30,7 @@ No explanation needed. If you fully understand how some stuff in Phobos works yo
 
 ### Providing screenshots/gifs/videos to showcase features
 
-Those would be used in docs and with a link to the respective mod as a bonus for the mod author.
+Those would be used in docs and with a link to the respective mod as a bonus for the mod author. To record gifs you can use such apps as, for example, [GifCam](http://blog.bahraniapps.com/gifcam/).
 
 > Please, provide screenshots, gifs and videos in their natural size and without excess stuff or length.
 
