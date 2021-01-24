@@ -1,16 +1,16 @@
 This page describes all the engine features that are either new and introduced by Phobos or significantly extended or expanded.
 
-## TechnoTypes
-
 ## Buildings
+
 ### Extended building upgrades logic
 
 ![](https://media.moddb.com/cache/images/mods/1/35/34805/thumb_620x2000/powersup.owner.png)
 
-*Upgrading self and ally Power Plants in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
+*Upgrading own and allied Power Plants in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
 
-- Building upgrades now can be placed on own buildings, on allied buildings and/or on enemy buildings. These three owners can be specified via the respective tag, comma-separated. When upgrade is placed on building, it automatically changes it's owner to match the building's owner.
-- One upgrade can now be applied to multiple buildings via the respective tag, comma-separated.
+- Building upgrades now can be placed on own buildings, on allied buildings and/or on enemy buildings. These three owners can be specified via a new tag, comma-separated. When upgrade is placed on building, it automatically changes it's owner to match the building's owner.
+- One upgrade can now be applied to multiple buildings via a new tag, comma-separated.
+  - Currently Ares-introduced build limit for building upgrades doesn't work with this feature. This may change in future.
 
 In `rulesmd.ini`:
 ```ini
@@ -20,9 +20,21 @@ PowersUp.Buildings= ; list of BuildingTypes
 ```
 
 ## Vehicles
+
+### Customizable disk laser radius
+
+- You can now set disk laser animation radius using a new tag.
+
+In `rulesmd.ini`:
+```ini
+[SOMEWEAPON]          ; WeaponType
+DiskLaser.Radius=38.2 ; floating point value
+                      ; 38.2 is roughly the default saucer disk radius
+```
+
 ### Remember target when deployed
 
-- Vehicle to building deployers will keep their target when deploying.
+- Vehicle to building deployers can now keep their target when deploying.
 
 In `rulesmd.ini`:
 ```ini
@@ -65,3 +77,9 @@ In `rulesmd.ini`:
 [SOMEWARHEAD] ; Warhead
 BigGap=no     ; boolean
 ```
+
+## Bugfixes and miscellanous
+
+- Fixed the bug when deploying mindcontrolled vehicle into a building permanently trasferred the control to the house which mindcontrolled it.
+  - Currently doesn't work correctly with unit-to-building deployers which grant superweapon on deploy.
+- SHP debris shadows now respect the `Shadow` tag.
