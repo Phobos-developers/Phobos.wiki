@@ -1,8 +1,8 @@
 - Project info
-  - [Home]
-  - [Contributing]
+  - [[Home]]
+  - [[Contributing]]
 - Documentation
-  - [New and Enhanced Logics]
-  - [Fixed and Improved Logics]
-  - [User Interface]
-  - [Miscellanous]
+  - [[New and Enhanced Logics]]
+  - [[Fixed and Improved Logics]]
+  - [[User Interface]]
+  - [[Miscellanous]]
