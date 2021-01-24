@@ -3,7 +3,7 @@
   - [[Contributing]]
   - [[Credits]]
 - Documentation
-  - [[New and Enhanced Logics]]
-  - [[Fixed and Improved Logics]]
+  - [[New or Enhanced Logics]]
+  - [[Fixed or Improved Logics]]
   - [[User Interface]]
   - [[Miscellanous]]
