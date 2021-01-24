@@ -59,6 +59,7 @@ TransactMoney=0 ; integer - credits added or subtracted
 ### Reveal map for owner on impact
 
 ![image](https://cdn.discordapp.com/attachments/773636942775582720/803047875944775680/revealwarhead.gif)
+
 *SpySat=yes on [NUKE] warhead reveals the map when nuclear missile detonates*
 
 - Warheads can now reveal the entire map on impact.
