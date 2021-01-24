@@ -1,8 +1,8 @@
-Welcome to the Phobos wiki!
+Welcome to the Phobos wiki! This wiki is WIP, so expect structure changes. 
 
-This wiki is WIP, so expect structure changes.
+For now you can discuss the project at a [dedicated channel](https://discord.gg/sZeMzz6qVg) on C&C Mod Haven (which is my C&C modding server).
 
-## How to read this wiki
+## How to read docs
 
 The documentation content is split by a few major categories (similiar to Ares docs), each represented with a page on the right. Each page has it's contents grouped into multiple subcategories, be it buildings, technotypes, infantry, superweapons or something else, for ease of navigation when the ToCs would be implemented.
 
