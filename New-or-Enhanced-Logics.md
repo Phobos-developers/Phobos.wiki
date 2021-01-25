@@ -23,7 +23,7 @@ PowersUp.Buildings= ; list of BuildingTypes
 
 ### Customizable disk laser radius
 
-![](https://media.discordapp.net/attachments/773636942775582720/803075132737585192/disklaser_radius_values.gif)
+![](https://media.discordapp.net/attachments/773636942775582720/803077894988759050/disklaser_radius_values.gif)
 
 - You can now set disk laser animation radius using a new tag.
 
