@@ -36,7 +36,8 @@ DiskLaser.Radius=38.2 ; floating point value
 
 ### Remember target when deployed
 
-![image](https://cdn.discordapp.com/attachments/773636942775582720/803068359721091082/remember_target_after_deploying.gif)
+![image](https://cdn.discordapp.com/attachments/773636942775582720/803068359721091082/remember_target_after_deploying.gif)  
+*Vehicle keeping target after deployed to building in [C&C: Reloaded](https://www.moddb.com/mods/cncreloaded/)*
 
 - Vehicle to building deployers can now keep their target when deploying.
 
