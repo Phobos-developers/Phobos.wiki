@@ -34,20 +34,8 @@ DiskLaser.Radius=38.2 ; floating point value
                       ; 38.2 is roughly the default saucer disk radius
 ```
 
-### Remember target when deployed
-
-![image](https://cdn.discordapp.com/attachments/773636942775582720/803068359721091082/remember_target_after_deploying.gif)  
-*Vehicle keeping target after deployed to building in [C&C: Reloaded](https://www.moddb.com/mods/cncreloaded/)*
-
-- Vehicle to building deployers can now keep their target when deploying.
-
-In `rulesmd.ini`:
-```ini
-[SOMEVEHICLE]              ; TechnoType
-Deployed.RememberTarget=no ; boolean
-```
-
 ## Warheads
+
 ### Generate credits on impact
 
 ![image](https://media.moddb.com/cache/images/mods/1/30/29781/thumb_620x2000/hackerfinallyworks.gif)  
