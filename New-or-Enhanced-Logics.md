@@ -19,21 +19,6 @@ PowersUp.Owner=Self ; list of owners (Self, Ally and/or Enemy)
 PowersUp.Buildings= ; list of BuildingTypes
 ```
 
-## Vehicles
-
-### Customizable disk laser radius
-
-![](https://media.discordapp.net/attachments/773636942775582720/803077894988759050/disklaser_radius_values.gif)
-
-- You can now set disk laser animation radius using a new tag.
-
-In `rulesmd.ini`:
-```ini
-[SOMEWEAPON]          ; WeaponType
-DiskLaser.Radius=38.2 ; floating point value
-                      ; 38.2 is roughly the default saucer disk radius
-```
-
 ## Warheads
 
 ### Generate credits on impact
