@@ -1,10 +1,39 @@
 - Project info
   - [[Home]]
+    - [How to read docs](https://github.com/Phobos-developers/Phobos/wiki#how-to-read-docs)
+      - [How to read code snippets](https://github.com/Phobos-developers/Phobos/wiki#how-to-read-code-snippets)
   - [[Contributing]]
+    - [How to contribute to Phobos](https://github.com/Phobos-developers/Phobos/wiki/Contributing#how-to-contribute-to-phobos)
+      - [Research](https://github.com/Phobos-developers/Phobos/wiki/Contributing#research)
+      - [Code development](https://github.com/Phobos-developers/Phobos/wiki/Contributing#code-development)
+      - [Testing](https://github.com/Phobos-developers/Phobos/wiki/Contributing#testing)
+      - [Writing docs](https://github.com/Phobos-developers/Phobos/wiki/Contributing#writing-docs)
+      - [Providing screenshots/gifs/videos to showcase features](https://github.com/Phobos-developers/Phobos/wiki/Contributing#providing-screenshotsgifsvideos-to-showcase-features)
+    - [Monetary support](https://github.com/Phobos-developers/Phobos/wiki/Contributing#monetary-support)
 
 - Documentation
   - [[General Info]]
+    - [Build types](https://github.com/Phobos-developers/Phobos/wiki/General-Info#build-types)
+      - [Disabling development build warning](https://github.com/Phobos-developers/Phobos/wiki/General-Info#disabling-development-build-warning)
+    - [Saved games filtering](https://github.com/Phobos-developers/Phobos/wiki/General-Info#saved-games-filtering)
+    - [Compatibility](https://github.com/Phobos-developers/Phobos/wiki/General-Info#compatibility)
   - [[New or Enhanced Logics]]
+    - [Buildings](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#buildings)
+      - [Extended building upgrades logic](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#extended-building-upgrades-logic)
+    - [Warheads](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#warheads)
+      - [Generate credits on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#generate-credits-on-impact)
+      - [Reveal map for owner on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#reveal-map-for-owner-on-impact)
+      - [Shroud map for enemies on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#shroud-map-for-enemies-on-impact)
   - [[Fixed or Improved Logics]]
+    - [Bugfixes and miscellanous](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#bugfixes-and-miscellanous)
+    - [Vehicles](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#vehicles)
+      - [Customizable disk laser radius](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#customizable-disk-laser-radius)
+      - [Remember target when deployed](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#remember-target-when-deployed)
   - [[User Interface]]
-  
+    - [Audio](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#audio)
+    - [Bugfixes and miscellanous](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#bugfixes-and-miscellanous)
+    - [Hide health bars](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#hide-health-bars)
+    - [Loading screen improvements](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#loading-screen-improvements)
+    - [Sidebar / Battle UI](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#sidebar--battle-ui)
+    - [Tooltips](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#tooltips)
+      - [Extended sidebar tooltips](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#extended-sidebar-tooltips)
