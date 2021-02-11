@@ -32,6 +32,7 @@
   - [[User Interface]]
     - [Audio](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#audio)
     - [Bugfixes and miscellanous](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#bugfixes-and-miscellanous)
+    - [Low priority for box selection](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#low-priority-for-box-selection)
     - [Hide health bars](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#hide-health-bars)
     - [Loading screen improvements](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#loading-screen-improvements)
     - [Sidebar / Battle UI](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#sidebar--battle-ui)
