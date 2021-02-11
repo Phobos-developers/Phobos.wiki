@@ -18,6 +18,19 @@ IngameScore.LoseTheme= ; soundtrack theme ID
 - You can specify custom `gamemd.exe` icon via `-icon` command line argument followed by absolute or relative path to an *.ico file (f. ex. `gamemd.exe -icon Resources/clienticon.ico`).
   - Currently doesn't work with CnC-DDraw as it overrides the icon too.
 
+## Low priority for box selection
+
+![smartvesters](https://user-images.githubusercontent.com/17500545/107152249-8e065c80-696f-11eb-994d-93cb37a8d125.gif)  
+*Harvesters not selected together with battle units in [Rise of the East](https://www.moddb.com/mods/riseoftheeast) mod*
+
+- You can now set lower priority for an ingame object (currently has effect on units mostly), which means it will be excluded from box selection if there's at least one normal priority unit in the box. Otherwise it would be selected as normal. Works with box+type selecting (type select hotkey + drag) and regular box selecting. Box shift-selection adds low-priority units to the group if there are no normal priority units among the appended ones.
+
+In `rulesmd.ini`:
+```ini
+[SOMETECHNO]            ; TechnoType
+LowSelectionPriority=no ; boolean
+```
+
 ## Hide health bars
 
 ![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)  
