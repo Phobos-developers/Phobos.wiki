@@ -91,7 +91,7 @@ Sidebar.GDIPositions= ; boolean
 - Sidebar tooltips can now display extended information about the TechnoType/SWType when hovered over it's cameo. In addition the low character limit is lifted when the feature is enabled via the corresponding tag, allowing for 1024 character long tooltips.
 - TechnoType's tooltip would display it's name, cost, power and description (when applicable).
 - SWType's tooltip would display it's name, cost,  and recharge time (when applicable).
-- Extended tooltips don't use `TXT_MONEY_FORMAT_1` and `TXT_MONEY_FORMAT_2`. Instead you can specify cost, power and time labels (displayed before correspoding values) with the corresponding tags. By default characters `$ U+0024`, `⚡ U+26A1` and `⌚ U+231A` are used.
+- Extended tooltips don't use `TXT_MONEY_FORMAT_1` and `TXT_MONEY_FORMAT_2`. Instead you can specify cost, power and time labels (displayed before correspoding values) with the corresponding tags. Characters `$ U+0024`, `⚡ U+26A1` and `⌚ U+231A` are used by default.
 - Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
 - The tooltips can now go over the sidebar bounds to accomodate for longer contents. You can control maximum text width with a new tag (paddings are excluded from the number you specify).
 
@@ -101,15 +101,15 @@ In `uimd.ini`:
 ```ini
 [ToolTips]
 ExtendedToolTips=no ; boolean
-CostLabel=          ; CSF entry key
-PowerLabel=         ; CSF entry key
-TimeLabel=          ; CSF entry key
+CostLabel=<none>    ; CSF entry key
+PowerLabel=<none>   ; CSF entry key
+TimeLabel=<none>    ; CSF entry key
 MaxWidth=0          ; integer, pixels
 ```
 In `rulesmd.ini`:
 ```ini
-[SOMENAME]     ; TechnoType or SWType
-UIDescription= ; CSF entry key
+[SOMENAME]           ; TechnoType or SWType
+UIDescription=<none> ; CSF entry key
 ```
 
 - The descriptions are designed to be toggleable by users. For now you can only do that externally via client or manually.
