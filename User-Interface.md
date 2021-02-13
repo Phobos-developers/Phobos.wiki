@@ -13,7 +13,6 @@ IngameScore.LoseTheme= ; soundtrack theme ID
 
 ## Bugfixes and miscellanous
 
-- Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
 - Enabled ability to load full-color non-paletted PCX graphics of any bitness. This applies to every single PCX file that is loaded, including the Ares-supported PCX files.
 - You can specify custom `gamemd.exe` icon via `-icon` command line argument followed by absolute or relative path to an *.ico file (f. ex. `gamemd.exe -icon Resources/clienticon.ico`).
   - Currently doesn't work with CnC-DDraw as it overrides the icon too.
@@ -29,6 +28,14 @@ In `rulesmd.ini`:
 ```ini
 [SOMETECHNO]            ; TechnoType
 LowSelectionPriority=no ; boolean
+```
+
+- This behavior is designed to be toggleable by users. For now you can only do that externally via client or manually.
+
+In `RA2MD.ini`:
+```ini
+[Phobos]
+PrioritySelectionFiltering=yes ; bool
 ```
 
 ## Hide health bars
@@ -85,8 +92,10 @@ Sidebar.GDIPositions= ; boolean
 - TechnoType's tooltip would display it's name, cost, power and description (when applicable).
 - SWType's tooltip would display it's name, cost,  and recharge time (when applicable).
 - Extended tooltips don't use `TXT_MONEY_FORMAT_1` and `TXT_MONEY_FORMAT_2`. Instead you can specify cost, power and time labels (displayed before correspoding values) with the corresponding tags. By default characters `$ U+0024`, `⚡ U+26A1` and `⌚ U+231A` are used.
+- Fixed a bug when switching build queue tabs via QWER didn't make tooltips disappear as they should, resulting in stuck tooltips.
+- The tooltips can now go over the sidebar bounds to accomodate for longer contents. You can control maximum text width with a new tag (paddings are excluded from the number you specify).
 
-> If you use the vanilla font in your mod, you can use the improved font v3 and higher which among everything already includes the mentioned icons.
+> If you use the vanilla font in your mod, you can use [the improved font](https://github.com/Phobos-developers/Phobos/releases/download/build-2/ImprovedFont-v3.zip) (v3 and higher) which among everything already includes the mentioned icons. Otherwise you'd need to draw them yourself using WWFontEditor, for example.
 
 In `uimd.ini`:
 ```ini
@@ -95,6 +104,7 @@ ExtendedToolTips=no ; boolean
 CostLabel=          ; CSF entry key
 PowerLabel=         ; CSF entry key
 TimeLabel=          ; CSF entry key
+MaxWidth=0          ; integer, pixels
 ```
 In `rulesmd.ini`:
 ```ini
@@ -102,3 +112,10 @@ In `rulesmd.ini`:
 UIDescription= ; CSF entry key
 ```
 
+- The descriptions are designed to be toggleable by users. For now you can only do that externally via client or manually.
+
+In `RA2MD.ini`:
+```ini
+[Phobos]
+ToolTipDescriptions=yes ; bool
+```
