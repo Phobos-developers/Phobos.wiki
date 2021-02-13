@@ -17,7 +17,9 @@ IngameScore.LoseTheme= ; soundtrack theme ID
 - You can specify custom `gamemd.exe` icon via `-icon` command line argument followed by absolute or relative path to an *.ico file (f. ex. `gamemd.exe -icon Resources/clienticon.ico`).
   - Currently doesn't work with CnC-DDraw as it overrides the icon too.
 
-## Low priority for box selection
+## Battle screen UI/UX
+
+### Low priority for box selection
 
 ![smartvesters](https://user-images.githubusercontent.com/17500545/107152249-8e065c80-696f-11eb-994d-93cb37a8d125.gif)  
 *Harvesters not selected together with battle units in [Rise of the East](https://www.moddb.com/mods/riseoftheeast) mod*
@@ -38,7 +40,7 @@ In `RA2MD.ini`:
 PrioritySelectionFiltering=yes ; bool
 ```
 
-## Hide health bars
+### Hide health bars
 
 ![](https://cdn.discordapp.com/attachments/773636942775582720/800924566808428564/healthbar.hide.png)  
 *Health bars hidden in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
@@ -51,7 +53,7 @@ In `rulesmd.ini`:
 HealthBar.Hide=no  ; boolean
 ```
 
-## Loading screen improvements
+## Loading screen
 
 `image stub`  
 *Improved loading screens used in [insert your mod name here]*
@@ -82,8 +84,6 @@ Sidebar.GDIPositions= ; boolean
 ```
 
 ## Tooltips
-
-### Extended sidebar tooltips
 
 ![image](https://user-images.githubusercontent.com/17500545/104979482-0fbc3780-5a0d-11eb-910f-cee76da7f2ed.png)  
 *Extended tooltips used in [CnC: Final War](https://www.moddb.com/mods/cncfinalwar)*
