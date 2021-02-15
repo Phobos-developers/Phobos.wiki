@@ -17,7 +17,7 @@
       - [Disabling development build warning](https://github.com/Phobos-developers/Phobos/wiki/General-Info#disabling-development-build-warning)
     - [Saved games filtering](https://github.com/Phobos-developers/Phobos/wiki/General-Info#saved-games-filtering)
     - [Compatibility](https://github.com/Phobos-developers/Phobos/wiki/General-Info#compatibility)
-  - [[New / Enhanced Logics]]
+  - [[New or Enhanced Logics]]
     - [Buildings](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#buildings)
       - [Extended building upgrades](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#extended-building-upgrades-logic)
     - [TechnoTypes](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#technotypes)
@@ -26,7 +26,7 @@
       - [Generate credits](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#generate-credits-on-impact)
       - [Reveal map for owner](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#reveal-map-for-owner-on-impact)
       - [Shroud map for enemies](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#shroud-map-for-enemies-on-impact)
-  - [[Fixed / Improved Logics]]
+  - [[Fixed or Improved Logics]]
     - [Bugfixes and misc.](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#bugfixes-and-miscellanous)
     - [Vehicles](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#vehicles)
       - [Customizable disk laser radius](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#customizable-disk-laser-radius)
