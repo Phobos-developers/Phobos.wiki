@@ -19,6 +19,20 @@ PowersUp.Owner=Self ; list of owners (Self, Ally and/or Enemy)
 PowersUp.Buildings= ; list of BuildingTypes
 ```
 
+## TechnoTypes
+
+### Mind control maximum range
+
+![image](https://user-images.githubusercontent.com/17500545/107949863-8f064200-6f9e-11eb-8929-413c7987b643.png)
+
+- Mind controllers now can have the upper limit of the control distance. Tag values greater than 0 will activate this feature.
+
+In rulesmd.ini:
+```ini
+[SOMETECHNO]               ; TechnoType
+MindControlRangeLimit=-1.0 ; double
+```
+
 ## Warheads
 
 ### Generate credits on impact
