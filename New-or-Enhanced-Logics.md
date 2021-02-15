@@ -23,7 +23,7 @@ PowersUp.Buildings= ; list of BuildingTypes
 
 ### Mind control maximum range
 
-![image](https://user-images.githubusercontent.com/17500545/107949863-8f064200-6f9e-11eb-8929-413c7987b643.png)
+![mcrangelimittest2](https://user-images.githubusercontent.com/17500545/107950652-b27dbc80-6f9f-11eb-8cf0-f47367130a22.gif)
 
 - Mind controllers now can have the upper limit of the control distance. Tag values greater than 0 will activate this feature.
 
