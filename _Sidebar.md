@@ -8,7 +8,7 @@
       - [Code development](https://github.com/Phobos-developers/Phobos/wiki/Contributing#code-development)
       - [Testing](https://github.com/Phobos-developers/Phobos/wiki/Contributing#testing)
       - [Writing docs](https://github.com/Phobos-developers/Phobos/wiki/Contributing#writing-docs)
-      - [Providing screenshots/gifs/videos to showcase features](https://github.com/Phobos-developers/Phobos/wiki/Contributing#providing-screenshotsgifsvideos-to-showcase-features)
+      - [Providing media](https://github.com/Phobos-developers/Phobos/wiki/Contributing#providing-screenshotsgifsvideos-to-showcase-features)
     - [Monetary support](https://github.com/Phobos-developers/Phobos/wiki/Contributing#monetary-support)
 
 - Documentation
@@ -17,21 +17,23 @@
       - [Disabling development build warning](https://github.com/Phobos-developers/Phobos/wiki/General-Info#disabling-development-build-warning)
     - [Saved games filtering](https://github.com/Phobos-developers/Phobos/wiki/General-Info#saved-games-filtering)
     - [Compatibility](https://github.com/Phobos-developers/Phobos/wiki/General-Info#compatibility)
-  - [[New or Enhanced Logics]]
+  - [[New / Enhanced Logics]]
     - [Buildings](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#buildings)
-      - [Extended building upgrades logic](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#extended-building-upgrades-logic)
+      - [Extended building upgrades](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#extended-building-upgrades-logic)
+    - [TechnoTypes](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#technotypes)
+      - [Mind control max. range](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#mind-control-maximum-range)
     - [Warheads](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#warheads)
-      - [Generate credits on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#generate-credits-on-impact)
-      - [Reveal map for owner on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#reveal-map-for-owner-on-impact)
-      - [Shroud map for enemies on impact](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#shroud-map-for-enemies-on-impact)
-  - [[Fixed or Improved Logics]]
-    - [Bugfixes and miscellanous](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#bugfixes-and-miscellanous)
+      - [Generate credits](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#generate-credits-on-impact)
+      - [Reveal map for owner](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#reveal-map-for-owner-on-impact)
+      - [Shroud map for enemies](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#shroud-map-for-enemies-on-impact)
+  - [[Fixed / Improved Logics]]
+    - [Bugfixes and misc.](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#bugfixes-and-miscellanous)
     - [Vehicles](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#vehicles)
       - [Customizable disk laser radius](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#customizable-disk-laser-radius)
       - [Remember target when deployed](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#remember-target-when-deployed)
   - [[User Interface]]
     - [Audio](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#audio)
-    - [Bugfixes and miscellanous](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#bugfixes-and-miscellanous)
+    - [Bugfixes and misc.](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#bugfixes-and-miscellanous)
     - [Battle screen UI/UX](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#battle-screen-ui-ux)
       - [Low priority for box selection](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#low-priority-for-box-selection)
       - [Hide health bars](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#hide-health-bars)
