@@ -107,6 +107,7 @@ RemoveMindControl.ApplyCellSpread=no     ; boolean
 
 ### Custom 'SplashList' on Warheads
 
+![image](https://www.riseoftheeastmod.com/web/splashlistgif.gif)
 - Allows Warheads to play custom water splash animations. See vanilla's [Conventional](https://www.modenc.renegadeprojects.com/Conventional) system here
 
 *Note: Conventional=yes is not needed as this tag bypasses it*
@@ -130,6 +131,8 @@ SplashList=       ; list of animations, a random animation from the list to play
 - Projectiles can now be made targetable by certain TechnoTypes
 
 *Interceptor TechnoType's projectile must be Inviso=yes in order for it to work*
+
+*Friendly interceptable projectiles will also be aimed at if fired at a friendly target*
 
 In `rulesmd.ini`:
 ```ini
