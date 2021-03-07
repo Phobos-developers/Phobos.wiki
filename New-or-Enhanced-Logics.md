@@ -103,3 +103,43 @@ RemoveMindControl=no     ; boolean
 RemoveMindControl.AffectAllies=no     ; boolean
 RemoveMindControl.ApplyCellSpread=no     ; boolean
 ```
+
+
+### Custom 'SplashList' on Warheads
+
+- Allows Warheads to play custom water splash animations. See vanilla's [Conventional](https://www.modenc.renegadeprojects.com/Conventional) system here
+
+*Note: Conventional=yes is not needed as this tag bypasses it*
+
+*If EMEffect=yes (Ares feature) is used, a random animation from the list will be played instead*
+
+In `rulesmd.ini`:
+```ini
+[SOMEWARHEAD]     ; Warhead
+SplashList=       ; list of animations, a random animation from the list to play if EMEffect=yes
+```
+
+
+## Projectiles
+
+### Interceptor, Anti-Projectile System
+
+![image](https://user-images.githubusercontent.com/29500471/110206713-57622a00-7eba-11eb-9bdc-850dd312e2cb.gif)  
+*Interceptor= used in [Tiberium Crisis](https://www.moddb.com/mods/tiberium-crisis) mod*
+
+- Projectiles can now be made targetable by certain TechnoTypes
+
+*Interceptor TechnoType's projectile must be Inviso=yes in order for it to work*
+
+In `rulesmd.ini`:
+```ini
+
+[SOMETECHNO]     ; TechnoType
+Interceptor=     ; boolean, defaults to no
+Interceptor.GuardRange=     ; double, defaults to 0.0
+Interceptor.EliteGuardRange=     ; double, defaults to 0.0
+
+[SOMEPROJECTILE]
+Interceptable=     ; boolean, defaults to no
+```
+
