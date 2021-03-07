@@ -26,6 +26,8 @@
       - [Generate credits](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#generate-credits-on-impact)
       - [Reveal map for owner](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#reveal-map-for-owner-on-impact)
       - [Shroud map for enemies](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#shroud-map-for-enemies-on-impact)
+      - [Remove disguise](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#remove-disguise)
+      - [Break mind control](https://github.com/Phobos-developers/Phobos/wiki/New-or-Enhanced-Logics#break-mind_control)
   - [[Fixed or Improved Logics]]
     - [Bugfixes and misc.](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#bugfixes-and-miscellanous)
     - [Vehicles](https://github.com/Phobos-developers/Phobos/wiki/Fixed-or-Improved-Logics#vehicles)
