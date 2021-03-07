@@ -73,3 +73,33 @@ In `rulesmd.ini`:
 [SOMEWARHEAD] ; Warhead
 BigGap=no     ; boolean
 ```
+
+
+### Remove disguise on impact
+
+- Warheads can now remove disguise of spies.
+- Set Attributes to determine whether this logic affects allies or apply cellspread.
+
+In `rulesmd.ini`:
+```ini
+[SOMEWARHEAD] ; Warhead
+RemoveDisguise=no     ; boolean
+RemoveDisguise.AffectAllies=no     ; boolean
+RemoveDisguise.ApplyCellSpread=no     ; boolean
+```
+
+
+### Break MindControl on impact
+
+- Warheads can now break mind control.
+- Set Attributes to determine whether this logic affects allies or apply cellspread.
+
+*This logic is not available for PermaMCed objects*
+
+In `rulesmd.ini`:
+```ini
+[SOMEWARHEAD] ; Warhead
+RemoveMindControl=no     ; boolean
+RemoveMindControl.AffectAllies=no     ; boolean
+RemoveMindControl.ApplyCellSpread=no     ; boolean
+```
