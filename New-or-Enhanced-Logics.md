@@ -89,19 +89,17 @@ RemoveDisguise.ApplyCellSpread=no     ; boolean
 ```
 
 
-### Break MindControl on impact
+### Break Mind Control on impact
 
-- Warheads can now break mind control.
+- Warheads can now break mind control (doesn't apply to perma-MC-ed objects).
 - Set Attributes to determine whether this logic affects allies or apply cellspread.
-
-*This logic is not available for PermaMCed objects*
 
 In `rulesmd.ini`:
 ```ini
-[SOMEWARHEAD] ; Warhead
-RemoveMindControl=no     ; boolean
-RemoveMindControl.AffectAllies=no     ; boolean
-RemoveMindControl.ApplyCellSpread=no     ; boolean
+[SOMEWARHEAD]                        ; Warhead
+RemoveMindControl=no                 ; boolean
+RemoveMindControl.AffectAllies=no    ; boolean
+RemoveMindControl.ApplyCellSpread=no ; boolean
 ```
 
 
@@ -110,37 +108,32 @@ RemoveMindControl.ApplyCellSpread=no     ; boolean
 ![image](https://www.riseoftheeastmod.com/web/splashlistgif.gif)
 - Allows Warheads to play custom water splash animations. See vanilla's [Conventional](https://www.modenc.renegadeprojects.com/Conventional) system here
 
-*Note: Conventional=yes is not needed as this tag bypasses it*
+*Note: `Conventional=yes` is not needed as this tag bypasses it*
 
 In `rulesmd.ini`:
 ```ini
-[SOMEWARHEAD]     ; Warhead
-SplashList=       ; list of animations to play
-SplashList.PickRandom=      ; play a random animation from the list? boolean, defaults to no
+[SOMEWARHEAD]            ; Warhead
+SplashList=<none>        ; list of animations to play
+SplashList.PickRandom=no ; play a random animation from the list? boolean, defaults to no
 ```
 
 
 ## Projectiles
 
-### Interceptor, Anti-Projectile System
+### Projectile Interceptor Logic
 
 ![image](https://user-images.githubusercontent.com/29500471/110206713-57622a00-7eba-11eb-9bdc-850dd312e2cb.gif)  
-*Interceptor= used in [Tiberium Crisis](https://www.moddb.com/mods/tiberium-crisis) mod*
+*Interceptor logic used in [Tiberium Crisis](https://www.moddb.com/mods/tiberium-crisis) mod*
 
-- Projectiles can now be made targetable by certain TechnoTypes
-
-*Interceptor TechnoType's projectile must be Inviso=yes in order for it to work*
-
-*Friendly interceptable projectiles will also be aimed at if fired at a friendly target*
+- Projectiles can now be made targetable by certain TechnoTypes. Interceptor TechnoType's projectile must be `Inviso=yes` in order for it to work and the projectile must be used in a primary Weapon. 
 
 In `rulesmd.ini`:
 ```ini
+[SOMETECHNO]                    ; TechnoType
+Interceptor=no                  ; boolean
+Interceptor.GuardRange=0.0      ; double
+Interceptor.EliteGuardRange=0.0 ; double
 
-[SOMETECHNO]     ; TechnoType
-Interceptor=     ; boolean, defaults to no
-Interceptor.GuardRange=     ; double, defaults to 0.0
-Interceptor.EliteGuardRange=     ; double, defaults to 0.0
-
-[SOMEPROJECTILE]
-Interceptable=     ; boolean, defaults to no
+[SOMEPROJECTILE] ; Projectile
+Interceptable=no ; boolean
 ```
