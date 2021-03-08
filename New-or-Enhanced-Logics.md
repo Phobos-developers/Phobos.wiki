@@ -120,10 +120,10 @@ SplashList.PickRandom=no ; play a random animation from the list? boolean, defau
 
 ## Projectiles
 
-### Projectile Interceptor Logic
+### Projectile Interception Logic
 
 ![image](https://user-images.githubusercontent.com/29500471/110206713-57622a00-7eba-11eb-9bdc-850dd312e2cb.gif)  
-*Interceptor logic used in [Tiberium Crisis](https://www.moddb.com/mods/tiberium-crisis) mod*
+*Interception logic used in [Tiberium Crisis](https://www.moddb.com/mods/tiberium-crisis) mod*
 
 - Projectiles can now be made targetable by certain TechnoTypes. Interceptor TechnoType's projectile must be `Inviso=yes` in order for it to work and the projectile must be used in a primary Weapon. 
 
