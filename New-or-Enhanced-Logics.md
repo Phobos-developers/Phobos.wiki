@@ -112,12 +112,11 @@ RemoveMindControl.ApplyCellSpread=no     ; boolean
 
 *Note: Conventional=yes is not needed as this tag bypasses it*
 
-*If EMEffect=yes (Ares feature) is used, a random animation from the list will be played instead*
-
 In `rulesmd.ini`:
 ```ini
 [SOMEWARHEAD]     ; Warhead
-SplashList=       ; list of animations, a random animation from the list to play if EMEffect=yes
+SplashList=       ; list of animations to play
+SplashList.PickRandom=      ; if set to yes, a random animation from the list will be picked. boolean, defaults to no
 ```
 
 
@@ -145,4 +144,3 @@ Interceptor.EliteGuardRange=     ; double, defaults to 0.0
 [SOMEPROJECTILE]
 Interceptable=     ; boolean, defaults to no
 ```
-
