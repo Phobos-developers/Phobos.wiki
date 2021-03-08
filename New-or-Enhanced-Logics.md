@@ -116,7 +116,7 @@ In `rulesmd.ini`:
 ```ini
 [SOMEWARHEAD]     ; Warhead
 SplashList=       ; list of animations to play
-SplashList.PickRandom=      ; if set to yes, a random animation from the list will be picked. boolean, defaults to no
+SplashList.PickRandom=      ; play a random animation from the list? boolean, defaults to no
 ```
 
 
