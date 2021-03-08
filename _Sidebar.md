@@ -45,3 +45,5 @@
     - [Loading screen](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#loading-screen)
     - [Sidebar / Battle UI](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#sidebar--battle-ui)
     - [Tooltips](https://github.com/Phobos-developers/Phobos/wiki/User-Interface#tooltips)
+  - [[Miscellanous]]
+    - [Dump Object Info](https://github.com/Phobos-developers/Phobos/wiki/Miscellanous#dump-object-info)
