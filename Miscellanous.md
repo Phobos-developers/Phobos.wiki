@@ -9,8 +9,8 @@ This page describes every change in Phobos that wasn't categorized into a proper
 
 - There's a new hotkey to dump selected/hovered object info on press. Available only when the debug tag is set.
 
-In `RA2MD.ini`:
+In `RULESMD.ini`:
 ```ini
-[Phobos]
-DevelopmentCommands=no ; boolean
+[GlobalControls]
+DebugKeysEnabled=yes ; boolean
 ```
