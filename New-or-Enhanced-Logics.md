@@ -106,9 +106,7 @@ RemoveMindControl.ApplyCellSpread=no ; boolean
 ### Custom 'SplashList' on Warheads
 
 ![image](https://www.riseoftheeastmod.com/web/splashlistgif.gif)
-- Allows Warheads to play custom water splash animations. See vanilla's [Conventional](https://www.modenc.renegadeprojects.com/Conventional) system here
-
-*Note: `Conventional=yes` is not needed as this tag bypasses it*
+- Allows Warheads to play custom water splash animations. See vanilla's [Conventional](https://www.modenc.renegadeprojects.com/Conventional) system here.
 
 In `rulesmd.ini`:
 ```ini
