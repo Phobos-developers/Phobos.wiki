@@ -118,7 +118,7 @@ SplashList.PickRandom=no ; play a random animation from the list? boolean, defau
 
 ### Kill spawned aircrafts on Low Power
 
-- Powered=yes structures that spawns like Aircrafts Carriers will stop targeting the enemy with low power.
+- Powered=yes structures that spawns like Aircrafts Carriers will stop targeting the enemy if low power.
 - Spawned aircrafts self-destructs if they are flying.
 
 In `rulesmd.ini`:
