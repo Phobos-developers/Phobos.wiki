@@ -123,8 +123,8 @@ SplashList.PickRandom=no ; play a random animation from the list? boolean, defau
 
 In `rulesmd.ini`:
 ```ini
-[SOMESTRUCTURE]                      ; BuildingType
-Powered.KillSpawns=no                ; boolean
+[SOMESTRUCTURE]       ; BuildingType
+Powered.KillSpawns=no ; boolean
 ```
 
 
