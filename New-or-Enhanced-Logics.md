@@ -82,10 +82,10 @@ BigGap=no     ; boolean
 
 In `rulesmd.ini`:
 ```ini
-[SOMEWARHEAD] ; Warhead
-RemoveDisguise=no     ; boolean
+[SOMEWARHEAD]                      ; Warhead
+RemoveDisguise=no                  ; boolean
 RemoveDisguise.AffectAllies=no     ; boolean
-RemoveDisguise.ApplyCellSpread=no     ; boolean
+RemoveDisguise.ApplyCellSpread=no  ; boolean
 ```
 
 
@@ -125,6 +125,19 @@ In `rulesmd.ini`:
 ```ini
 [SOMESTRUCTURE]       ; BuildingType
 Powered.KillSpawns=no ; boolean
+```
+
+
+### Spawns Limit Range
+
+- The spawned units will abort the infinite pursuit if the enemy is out of range.
+Spawner.ExtraLimitRange adds extra pursuit range to the spawned units.
+
+In `rulesmd.ini`:
+```ini
+[SOMETECHNO]              ; TechnoType
+Spawner.LimitRange=no     ; boolean
+Spawner.ExtraLimitRange=0 ; integer
 ```
 
 
